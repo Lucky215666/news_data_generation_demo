@@ -1,0 +1,21 @@
+# 环境与依赖
+.venv/
+__pycache__/
+*.pyc
+
+# 配置文件（包含密钥）
+.env
+
+# 临时输出文件
+raw_news.csv
+generated_news.jsonl
+failed_news.jsonl
+quality_report.xlsx
+
+# IDE
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db
